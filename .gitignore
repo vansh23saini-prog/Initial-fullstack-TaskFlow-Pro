@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+.vscode/
+server/taskflow.db
+server/db.json
